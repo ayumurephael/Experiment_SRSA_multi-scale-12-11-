@@ -1,0 +1,20 @@
+{
+  "revision": "experiment3-1",
+  "weights_step": 16000,
+  "public_checkpoint_sha256": "7349e86b9149233ec79e866035c85e32c636153a00181fe5634f934fb174f7aa",
+  "training_checkpoint_sha256": "a39cfb416daedcfc602d703e632024dd7569d6edf04f7c1125f32335abc18ef1",
+  "inputs": "Only all observed channels on the retained time grid. No benchmark prefix, labels, file name, event boundaries, channel names, calendar information or other records enter the numerical detector.",
+  "split": "12 content-disjoint Tuning-M vs 180 Eva-M. The same models and operators apply to every record. Prior studies inspected this public benchmark. This is a retrospective transfer experiment.",
+  "geometry": {"primary_factor": 2, "native_width": 2048, "native_stride": 512, "long_width": 4096, "long_stride": 1024, "coverage": "append final end-aligned window; actual length if shorter"},
+  "common_scaler": "Entire raw record median and IQR per channel, scale max(0.001,IQR/1.349) if IQR>=0.001 else 1, FP32 clip +/-30. Use exactly the same scaler for A,B,C,D,E in a record.",
+  "A": "native observations, 2048/512, shared raw scaler",
+  "B": "trailing box mean with true edge count, stride 1, 2048/512, shared scaler; at the final right edge use the actual final partial bin, if present. Sampling B at the D block endpoints then yields D exactly",
+  "C": "take last raw sample in every fixed nonempty two-point block; report at last sample of the block; clipped linear interpolation on the original grid; 2048/512 shared scaler",
+  "D": "take physical mean of the same observations in each block, float64 accumulate then float32; interpolation and scaler identical to C",
+  "E": "native observations, 4096/1024, same scaler as A. Nominal physical width and hop match those of C and D",
+  "F": "replace only D's shared raw scaler by a full-record scaler fitted to the D view (F_record); separately compare the archived D view with its own per-window scaler. D timing conventions identical in this comparison",
+  "G": "D and A with their shared scaler. Within each view average pre-final-LayerNorm point vectors over overlapping windows, interpolate those vectors to the endpoint clock of C and D. Fixed equal mean of the two vectors, then original FP32 LayerNorm and linear classifier. Paired comparator separately applies the identical head to each vector and averages the two outputs. Also measure the difference to ordinary BF16 per-window score averaging. Retain only score arrays.",
+  "follow_up_phase": "Replace right-edge decimation by the first raw sample on the same two-point blocks, place on its true first-sample clock. Measures sensitivity to phase. Locked before formal evaluation.",
+  "cached_scale_series": "Use existing per-view per-window normalization, real block centers and the unchanged Softplus readout to study the addition of one octave at a time. Evaluate the six single block means and all six nested prefixes of (1,2,4,8,16,32); single scale Softplus is monotone. Development designates the smallest prefix with the best development mean (ties rounded to 12 decimal places). All fixed depths are declared factorial conditions, never selected by Eva.",
+  "report_gate": "Only complete finite 180-file method vectors with unrounded file-equal VUS-PR >0.4 are listed in the HTML. Negative controls remain in the linked audit. Paired effects are in percentage points. Unequal distribution of sources is shown via deduplicated and source-balanced views."
+}

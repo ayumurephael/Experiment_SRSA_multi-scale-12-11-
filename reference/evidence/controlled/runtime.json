@@ -1,0 +1,17 @@
+{
+  "torch": "2.2.1+cu121",
+  "cuda": "12.1",
+  "cudnn": 8902,
+  "device": "NVIDIA A100 80GB PCIe",
+  "capability": [
+    8,
+    0
+  ],
+  "sources": {
+    "model": "4e6030cd52f79631d2797c19a717eb3de88515133f0372cceb3abfab7465e020",
+    "reference": "b31906ccabc6fffa8f0d66a423d275eedcefb38221508a3a92485c91593c766a",
+    "engine": "be0eb4990237c3b1c9b9da7c2593aed9624d1d80be7a62ab1aca6e876d10aa26",
+    "views": "d766f044ea653b188a5150da0752354bb542b7e65d762a30a21791c79138a6fe"
+  },
+  "numerical_core_sha256": "816cc54dccaa025f5c7115ffff8c5b2304a91834de892d974b515ab9a92732b1"
+}

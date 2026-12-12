@@ -1,0 +1,19 @@
+{
+  "split": "TSB-AD-M Eva",
+  "files": 180,
+  "weight": "equal per CSV",
+  "checkpoint_step": 16000,
+  "checkpoint_sha256": "7349e86b9149233ec79e866035c85e32c636153a00181fe5634f934fb174f7aa",
+  "means_0_to_1": {
+    "VUS-PR": 0.47313210883021667,
+    "VUS-ROC": 0.8629939023700579,
+    "AUC-PR": 0.44482057111509626,
+    "AUC-ROC": 0.843024706063274,
+    "Standard-F1": 0.4751844831839689,
+    "PA-F1": 0.6531326321167831,
+    "Event-based-F1": 0.5540663221463614,
+    "R-based-F1": 0.4418198109701957,
+    "Affiliation-F": 0.8560487394451095
+  },
+  "model_card": "https://huggingface.co/ayumurephael/SRSA-256-step16000/blob/8ef7488de24a16043ec4f3b3ae4aac1dc6e087cf/README.md"
+}

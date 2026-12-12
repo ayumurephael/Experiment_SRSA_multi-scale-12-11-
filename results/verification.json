@@ -1,0 +1,13 @@
+{
+  "real_official_case_files": [
+    "016_MSL_id_15_Sensor_tr_500_1st_780.csv",
+    "116_TAO_id_1_Environment_tr_500_1st_3.csv"
+  ],
+  "replayed_metrics_per_case": 9,
+  "max_abs_official_metric_error": 2.220446049250313e-16,
+  "frozen_cpu_end_to_end": "116_TAO_id_1_Environment_tr_500_1st_3.csv",
+  "valid_rows": 10000,
+  "channels": 3,
+  "compared_with": "ayumurephael/SRSA@a8721e8e0d97f1b859d5cf156fbcf878bea851be",
+  "max_abs_cpu_timestamp_score_error": 0.0
+}

@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/ayumurephael/SRSA",
+  "commit": "a8721e8e0d97f1b859d5cf156fbcf878bea851be",
+  "sha256": {
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "shifted_attention/__init__.py": "3d26e86a1c337111c3cc530b99fb26949a603d64f906c702d42b130206223551",
+    "shifted_attention/activation_policy.py": "989c9907c6d22c049b0d82a7d7e72152852acbf19285a8da02a5d9dc5ca81ac8",
+    "shifted_attention/attention.py": "8e9495f8d292992f821d503c90315e771e4b49568d5a51c0efecd670eaefe8b7",
+    "shifted_attention/config.py": "735d8bf3316b7076d7b6ad4eec61d2236b6d6ebe0b128f3edee5b62d22582825",
+    "shifted_attention/model.py": "45feac69c2fe662f22a3b1f8d0756a123bceb7305a1de8fa03b90abca3f74b4f",
+    "shifted_attention/srsa.py": "8cf83422bd4c614987277341a34dbd6a7a7636b8b68e104b21f5431c0801b022",
+    "shifted_attention/lag_vjp.py": "1af8241e8910e12a6227670b72bbcc03bfbbb9ed51031e1b0945eed8c8da8cca",
+    "shifted_attention/_lag_triton.py": "8c72a143f2d4f348b184c5d1582cd91cc6ab9c4546d6e158678d5c46c3c482b5",
+    "shifted_attention/evaluation/__init__.py": "063cb62e0745c8f2813cc339ddf1f5802872ee5b8022980d78761a2faa235030",
+    "shifted_attention/evaluation/softplus.py": "2a1b90bf4926dac4323df1b972237cd35afa0ad98086c6f697ed360383a70b2d",
+    "shifted_attention/evaluation/inference.py": "ee3b92b4d81823de2754bcac68f1fbaceddc66aece7e36041acc2cc0c830c59a",
+    "shifted_attention/evaluation/assets.py": "8da3555120b2dc92b2b45a781d290a711aea8493f86dd5ec8cac36dbbcdacf50"
+  }
+}

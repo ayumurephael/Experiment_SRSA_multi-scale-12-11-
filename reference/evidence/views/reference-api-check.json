@@ -1,0 +1,1 @@
+{"public_weights_sha256": "7349e86b9149233ec79e866035c85e32c636153a00181fe5634f934fb174f7aa", "shape": [193, 4], "prefix_points": 85, "scales": [1, 2, 4, 8, 16, 32], "max_abs_score_error": 0.0, "fisher_max_abs_score_error": 0.0, "archived_model_score_error": 0.0, "device": "cpu", "dtype": "float32"}

@@ -1,0 +1,30 @@
+{
+  "chosen": "acf_logit",
+  "means": {
+    "native": 0.3258326554575535,
+    "two_logit": 0.4321348940108338,
+    "two_prob": 0.42906028092711135,
+    "two_rank": 0.41809445438043613,
+    "two_soft_union": 0.4266283800450253,
+    "two_prefix_logit": 0.42919785895475204,
+    "two_prefix_max": 0.42919785895475204,
+    "two_acf_prob": 0.43713081935221215,
+    "two_acf_logit": 0.4382824132237861
+  },
+  "selection": "highest two-scale dev macro; same operator used on all 180 for two and six scales",
+  "files": [
+    "023_MITDB_id_5_Medical_tr_25000_1st_36913.csv",
+    "028_MITDB_id_10_Medical_tr_37500_1st_39948.csv",
+    "040_GHL_id_9_Sensor_tr_50000_1st_92001.csv",
+    "049_GHL_id_18_Sensor_tr_50000_1st_109001.csv",
+    "082_LTDB_id_4_Medical_tr_4456_1st_4556.csv",
+    "090_SVDB_id_7_Medical_tr_12157_1st_12257.csv",
+    "107_SVDB_id_24_Medical_tr_32805_1st_32905.csv",
+    "113_SVDB_id_30_Medical_tr_4552_1st_4652.csv",
+    "120_TAO_id_5_Environment_tr_500_1st_3.csv",
+    "126_TAO_id_11_Environment_tr_500_1st_7.csv",
+    "131_OPPORTUNITY_id_3_HumanActivity_tr_7016_1st_26691.csv",
+    "140_CATSv2_id_3_Sensor_tr_28307_1st_28407.csv"
+  ],
+  "code_sha256": "c4ec2f634930ed010eb36c5e99088e94dd23d5179407b68f1d745d57e7803c74"
+}

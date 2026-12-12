@@ -1,0 +1,21 @@
+{
+  "formulas": {
+    "vendor_blobs": 13,
+    "statistics_sources": 8,
+    "verified_catalog_entries": 57,
+    "statistical_history_prefix_checks": 5
+  },
+  "weights": {
+    "torch": "2.15.0+cpu",
+    "cpu_forward_shapes": [
+      [
+        149,
+        4
+      ]
+    ],
+    "release_full_model_max_abs": 6.6754102662214265e-09,
+    "reference_full_model_max_abs": 3.46327413275338e-09,
+    "neural_history_prefix_checks": 4,
+    "C_vs_F_contiguous_identical": true
+  }
+}

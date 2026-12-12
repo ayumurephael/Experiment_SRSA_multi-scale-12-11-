@@ -1,0 +1,38 @@
+{
+  "date_utc": "2026-12-12",
+  "observation_operator_cases": 24,
+  "toy_frozen_head_affine_max_abs_error": 1.1920928955078125e-7,
+  "actual_checkpoint_cpu": {
+    "sha256": "7349e86b9149233ec79e866035c85e32c636153a00181fe5634f934fb174f7aa",
+    "precision": "FP32",
+    "points": 35,
+    "channels": 4,
+    "scale_grids": 6,
+    "control_tracks": 12,
+    "max_affine_error": 9.5367431640625e-7,
+    "mean_absolute_pre_vs_post_head_difference": 1.141654133796692
+  },
+  "historical_score_replay": {
+    "cases": 4,
+    "readouts_per_case": 3,
+    "historical_float64_score_hashes_verified": 12,
+    "maximum_error_stock_vs_batched_or_expected_vus_pr": 1.3877787807814457e-16
+  },
+  "nine_metric_integration": {
+    "file": "016_MSL_id_15_Sensor_tr_500_1st_780.csv",
+    "points": 1096,
+    "method": "through_32",
+    "nine_finite_metrics": true,
+    "official_vus_pr": 0.27364928946271094
+  },
+  "cohort_cli": {
+    "development_subset_files": 2,
+    "evaluation_subset_files": 2,
+    "different_split_inputs": true,
+    "workers": 2,
+    "panels": ["depth", "coverage", "compression", "controls"],
+    "completed_dev_and_corresponding_locked_eva_for_each": true,
+    "maximum_difference_on_comparable_archived_rows_and_columns": 0.0,
+    "note": "The small development subset is solely a CLI integration test. The full 12-file calibration defines the historical deployment weights."
+  }
+}

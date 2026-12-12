@@ -1,0 +1,24 @@
+{
+  "checkpoint": "7349e86b9149233ec79e866035c85e32c636153a00181fe5634f934fb174f7aa",
+  "device": "cpu",
+  "precision": "float32",
+  "fixture_shape": [
+    2609,
+    2
+  ],
+  "prefix_length": 2560,
+  "matched_emission_times": [
+    7,
+    15,
+    31,
+    63,
+    127,
+    255,
+    511,
+    1023,
+    2047,
+    2559
+  ],
+  "max_abs_logit_change": 0.0,
+  "max_abs_offline_window_change": 0.5885814428329468
+}

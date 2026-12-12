@@ -1,0 +1,18 @@
+{
+  "files": 1080,
+  "secondary_receipts": 460,
+  "equal_input_receipts": 70,
+  "all_scale_positions": 38565779,
+  "all_emissions": 80462,
+  "csv_files": 180,
+  "scales": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "training_sha": "a39cfb416daedcfc602d703e632024dd7569d6edf04f7c1125f32335abc18ef1",
+  "public_sha": "7349e86b9149233ec79e866035c85e32c636153a00181fe5634f934fb174f7aa"
+}

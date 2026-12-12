@@ -1,0 +1,53 @@
+[
+  {
+    "file": "116_TAO_id_1_Environment_tr_500_1st_3.csv",
+    "points": 10000,
+    "max_abs_vus_error": 0.0,
+    "readouts": [
+      "offline",
+      "offline-crossfit",
+      "past-only",
+      "32-offline-fisher",
+      "1-2-4-8-16-32-offline-fisher",
+      "1-offline-fisher",
+      "1-8-offline-fisher",
+      "six-offline-softplus",
+      "six-offline-block-median",
+      "six-softplus-block-median"
+    ]
+  },
+  {
+    "file": "016_MSL_id_15_Sensor_tr_500_1st_780.csv",
+    "points": 1096,
+    "max_abs_vus_error": 0.0,
+    "readouts": [
+      "offline",
+      "offline-crossfit",
+      "past-only",
+      "32-offline-fisher",
+      "1-2-4-8-16-32-offline-fisher",
+      "1-offline-fisher",
+      "1-8-offline-fisher",
+      "six-offline-softplus",
+      "six-offline-block-median",
+      "six-softplus-block-median"
+    ]
+  },
+  {
+    "file": "166_SMAP_id_23_Sensor_tr_1113_1st_1890.csv",
+    "points": 4453,
+    "max_abs_vus_error": 0.0,
+    "readouts": [
+      "offline",
+      "offline-crossfit",
+      "past-only",
+      "32-offline-fisher",
+      "1-2-4-8-16-32-offline-fisher",
+      "1-offline-fisher",
+      "1-8-offline-fisher",
+      "six-offline-softplus",
+      "six-offline-block-median",
+      "six-softplus-block-median"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "trigger": "The three development-selected scales 1/8/32 track six-scale macro VUS-PR on Eva while the short and long event coverage diagnostics diverge. Test whether these three views can approximate all six without reference labels or another encoder pass.",
+  "teacher": "mean of timestamp-aligned Softplus logits for scales 1,2,4,8,16,32",
+  "student": "weighted sum of the three aligned Softplus curves at 1,8,32; one globally shared nonnegative coefficient vector summing to one",
+  "geometry_only": "interpolate each omitted scale linearly in log2(scale) between its neighboring retained evidence values; arithmetic mean over all six octave positions gives exact weights (2/6,2.5/6,1.5/6)",
+  "unlabelled_fit": "Within each development record center the three score tracks and teacher track by their own time means. Minimize the mean over records of the record mean square teacher error divided by that record's teacher variance. Skip a constant teacher. Solve the convex simplex least-squares exactly over its 7 nonempty faces; ties prefer the least deviation from equal weights.",
+  "promotion": "Compare geometry and fitted weighting to equal three-view mean using out-of-source development VUS-PR: hold every file from each development source out when fitting its weight vector; evaluate the geometry recipe as fixed. For each method separately, only if its held-out development file-mean exceeds equal weighting, lock it for Eva. Refit an advancing fitted recipe on all 12 development records without labels, then apply one global vector to all 180 Eva files. Never learn or choose a weight from Eva. The earlier outcome which motivated this follow-up is public, so this is exploratory evidence.",
+  "inference": "No training prefix, labels, names, per-file parameter fit, external source identifiers or attention-weight changes at deployment. Inputs and clock are identical to the original compact study."
+}

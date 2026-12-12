@@ -1,0 +1,86 @@
+{
+  "input_shape_and_alignment_cases": 24,
+  "stock_integrator_held_sources": 4,
+  "crosschecks": [
+    {
+      "file": "016_MSL_id_15_Sensor_tr_500_1st_780.csv",
+      "records": {
+        "1/8/32": {
+          "value": 0.3803496937532445,
+          "abs_error": 0.0,
+          "score_sha256": "f976ae3d6f1b5aaed9053702130972b28a74625292d9556e675e6749b42dfe8a"
+        },
+        "six": {
+          "value": 0.27364928946271094,
+          "abs_error": 0.0,
+          "score_sha256": "919d1b5d4559b14b6fde0c98d4feb22f8e312721aac5725a2e249110d25717a3"
+        },
+        "octave-interpolation": {
+          "value": 0.31989010428640813,
+          "abs_error": 0.0,
+          "score_sha256": "72d91ec8cb9ab557486f27334f6be80fd9dd29adb593082d8978b51a8165254e"
+        }
+      }
+    },
+    {
+      "file": "166_SMAP_id_23_Sensor_tr_1113_1st_1890.csv",
+      "records": {
+        "1/8/32": {
+          "value": 0.8676899365471901,
+          "abs_error": 0.0,
+          "score_sha256": "cd1da25d5e8dfeeb770a1f18aa53ba50d33056fab8389c8d83ac93f506ebad4f"
+        },
+        "six": {
+          "value": 0.8830356017475193,
+          "abs_error": 0.0,
+          "score_sha256": "3ae8eeae1c7111bb8f68e4bb3677c55e6c32f9333e583c23bae456fbe48151e7"
+        },
+        "octave-interpolation": {
+          "value": 0.8585213562645766,
+          "abs_error": 0.0,
+          "score_sha256": "5059503b52ec17d4387d46f0b83c8c0ed539cb1ef0bbc71ad9501b08c2d9d8ea"
+        }
+      }
+    },
+    {
+      "file": "133_OPPORTUNITY_id_5_HumanActivity_tr_1745_1st_6500.csv",
+      "records": {
+        "1/8/32": {
+          "value": 0.6021432006502121,
+          "abs_error": 0.0,
+          "score_sha256": "8af4b7b1df528fd47e7b3929ebbde19f8c2261970874ed8aa3e3e4b03480f404"
+        },
+        "six": {
+          "value": 0.6077843076291295,
+          "abs_error": 0.0,
+          "score_sha256": "6db8cfb97a2f9b5fff92e4e521954fd23a2f4de8cab83913e1dfbc4e192987c5"
+        },
+        "octave-interpolation": {
+          "value": 0.6049948858488796,
+          "abs_error": 0.0,
+          "score_sha256": "694793f06f1dd50b1cc3b190c302a5139442cca6b75bd6d4acbaf3bddedd9bb6"
+        }
+      }
+    },
+    {
+      "file": "127_TAO_id_12_Environment_tr_500_1st_24.csv",
+      "records": {
+        "1/8/32": {
+          "value": 0.1608238467641863,
+          "abs_error": 1.3877787807814457e-16,
+          "score_sha256": "3aa8dbda539b3242f51db27f450b3aa871e7e7de33a28f3e2dac8a6d1a46865a"
+        },
+        "six": {
+          "value": 0.15393798987411184,
+          "abs_error": 1.1102230246251565e-16,
+          "score_sha256": "7c09ae15a016eacd3f4a6f3e5c553e57ea0439b67923d019d7366e9262687af6"
+        },
+        "octave-interpolation": {
+          "value": 0.15924107504038015,
+          "abs_error": 1.1102230246251565e-16,
+          "score_sha256": "f59de3746fa8e7105c475713b8f5140dc57d23981b925316ffb694d8c396b8ed"
+        }
+      }
+    }
+  ]
+}

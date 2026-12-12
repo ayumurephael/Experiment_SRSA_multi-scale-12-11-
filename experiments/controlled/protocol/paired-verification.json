@@ -1,0 +1,24 @@
+{
+  "files": 180,
+  "observations": 164,
+  "sources": 17,
+  "method_file_mean": 0.47379490064851554,
+  "method_observation_mean": 0.4263991047493609,
+  "method_source_mean": 0.36884232466778455,
+  "estimate_pp": 0.06627918182989397,
+  "within_source_cluster_95_pp": [
+    -1.247595138834554,
+    1.5827780534842812
+  ],
+  "source_equal_estimate_pp": 0.2576633986652209,
+  "source_equal_95_pp": [
+    -1.309217289249052,
+    2.024801893925165
+  ],
+  "wins": 67,
+  "ties": 1,
+  "losses": 112,
+  "within_source_replicates": 40000,
+  "source_equal_replicates": 10000,
+  "seed": 17
+}

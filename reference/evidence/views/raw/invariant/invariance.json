@@ -1,0 +1,74 @@
+[
+  {
+    "c": 1,
+    "operation": "reorder",
+    "canonical_max_abs": 0.0,
+    "score_max_abs": 0.0
+  },
+  {
+    "c": 1,
+    "operation": "units",
+    "canonical_max_abs": 0.0,
+    "score_max_abs": 0.0
+  },
+  {
+    "c": 1,
+    "operation": "both",
+    "canonical_max_abs": 0.0,
+    "score_max_abs": 0.0
+  },
+  {
+    "c": 2,
+    "operation": "reorder",
+    "canonical_max_abs": 0.0,
+    "score_max_abs": 0.0
+  },
+  {
+    "c": 2,
+    "operation": "units",
+    "canonical_max_abs": 0.0,
+    "score_max_abs": 0.0
+  },
+  {
+    "c": 2,
+    "operation": "both",
+    "canonical_max_abs": 0.0,
+    "score_max_abs": 0.0
+  },
+  {
+    "c": 5,
+    "operation": "reorder",
+    "canonical_max_abs": 0.0,
+    "score_max_abs": 0.0
+  },
+  {
+    "c": 5,
+    "operation": "units",
+    "canonical_max_abs": 0.0,
+    "score_max_abs": 0.0
+  },
+  {
+    "c": 5,
+    "operation": "both",
+    "canonical_max_abs": 0.0,
+    "score_max_abs": 0.0
+  },
+  {
+    "c": 11,
+    "operation": "reorder",
+    "canonical_max_abs": 0.0,
+    "score_max_abs": 0.0
+  },
+  {
+    "c": 11,
+    "operation": "units",
+    "canonical_max_abs": 0.0,
+    "score_max_abs": 0.0
+  },
+  {
+    "c": 11,
+    "operation": "both",
+    "canonical_max_abs": 0.0,
+    "score_max_abs": 0.0
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "repository": "https://github.com/TheDatumOrg/TSB-AD",
+  "commit": "303dffbfc11612995b17b06633f8c9d0ea0e38e5",
+  "files": [
+    {
+      "path": "TSB_AD/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "TSB_AD/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "TSB_AD/utils/slidingWindows.py",
+      "sha256": "0ba65735c6572cd80e586409d4f653253d847e08fbae8e1da6e474e142e74af6"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "TSB_AD/evaluation/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "TSB_AD/evaluation/affiliation/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "TSB_AD/evaluation/affiliation/_affiliation_zone.py",
+      "sha256": "3b289bf11cebe614afabe353c873de90ba9debf8831aef8f73532870dce01ba2"
+    },
+    {
+      "path": "TSB_AD/evaluation/affiliation/_integral_interval.py",
+      "sha256": "8177e69eccb0ae4ea76b2f54f6799ae61758b5a103603fae3d1a3a8d331e7cda"
+    },
+    {
+      "path": "TSB_AD/evaluation/affiliation/_single_ground_truth_event.py",
+      "sha256": "a04b5daa0fb0ef68893807c7ab5d4353b43f0d5231ae06ef0006b2e6cf939165"
+    },
+    {
+      "path": "TSB_AD/evaluation/affiliation/generics.py",
+      "sha256": "16743b204d24feb8ba9deaabceb7b0cf900520136e8a3b77e499448fcaafbfc9"
+    },
+    {
+      "path": "TSB_AD/evaluation/affiliation/metrics.py",
+      "sha256": "9fe83cd2cb1cd4b1b3c7869971e94a18d5ea71b4103f88e347de70c8330cc060"
+    },
+    {
+      "path": "TSB_AD/evaluation/basic_metrics.py",
+      "sha256": "1fcddedf5ada1d5221f39ee568c7fddb9e7181bd7e1c19636c2cbecf40c97707"
+    },
+    {
+      "path": "TSB_AD/evaluation/metrics.py",
+      "sha256": "13957d15d3ebb2b743a4bebfa3a68af31e82a58ecc568557b4081ad90e38094d"
+    }
+  ]
+}

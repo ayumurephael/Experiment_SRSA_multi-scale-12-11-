@@ -1,0 +1,9 @@
+{
+  "count": 180,
+  "means": {
+    "offline": 0.4719763583225633,
+    "stream": 0.13280539764959443,
+    "offline_crossfit": 0.46672581842610883,
+    "standalone_crossfit": 0.38000865867359296
+  }
+}

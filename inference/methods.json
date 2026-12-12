@@ -1,0 +1,847 @@
+{
+  "m_db212143ae": {
+    "alias": "ref-two-first10",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "first10",
+    "fusion": "gaussian",
+    "name": "双尺度 + 前 10%统计 · 高斯",
+    "condition": "仅模型使用指定段",
+    "published_vus_pr_pct": 46.62911842801775
+  },
+  "m_bff0622615": {
+    "alias": "ref-six-crossfit",
+    "network": "reference",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "gaussian",
+    "name": "六尺度 + 五折统计 · 高斯",
+    "condition": "仅模型使用指定段",
+    "published_vus_pr_pct": 46.17218790042112
+  },
+  "m_ff2c5a9e6d": {
+    "alias": "ref-six-crossfit-fisher",
+    "network": "reference",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "fisher",
+    "name": "六尺度 + 五折统计 · Fisher",
+    "condition": "仅模型使用指定段",
+    "published_vus_pr_pct": 46.15545523521762
+  },
+  "m_09ea5f976b": {
+    "alias": "ref-two-block-median",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "median-blocks",
+    "fusion": "gaussian",
+    "name": "双尺度 + 分块中位统计 · 高斯",
+    "condition": "仅模型使用指定段",
+    "published_vus_pr_pct": 45.31190467891362
+  },
+  "m_4a2334a724": {
+    "alias": "ref-two-full-bank",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "all",
+    "fusion": "gaussian",
+    "name": "双尺度 + 全段自身建库统计 · 高斯",
+    "condition": "仅模型使用指定段",
+    "published_vus_pr_pct": 45.215341038904235
+  },
+  "m_8f166558fc": {
+    "alias": "ref-two-first50",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "first50",
+    "fusion": "gaussian",
+    "name": "双尺度 + 前 50%统计 · 高斯",
+    "condition": "仅模型使用指定段",
+    "published_vus_pr_pct": 45.0980779288906
+  },
+  "m_4975533172": {
+    "alias": "ref-two-crossfit-fisher",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "fisher",
+    "name": "双尺度 + 五折统计 · Fisher",
+    "condition": "仅模型使用指定段",
+    "published_vus_pr_pct": 44.957984037435644
+  },
+  "m_762f5e63da": {
+    "alias": "ref-two-crossfit",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "gaussian",
+    "name": "双尺度 + 五折隔离参考统计 · 高斯",
+    "condition": "仅模型使用指定段",
+    "published_vus_pr_pct": 44.82165709951401
+  },
+  "m_cfe940780f": {
+    "alias": "ref-native-crossfit",
+    "network": "reference",
+    "resolutions": [
+      1
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "gaussian",
+    "name": "原始时间网格 + 五折统计 · 高斯",
+    "condition": "仅模型使用指定段",
+    "published_vus_pr_pct": 43.52394488511194
+  },
+  "m_7498c0ee5a": {
+    "alias": "ref-native-crossfit-fisher",
+    "network": "reference",
+    "resolutions": [
+      1
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "fisher",
+    "name": "原始时间网格 + 五折统计 · Fisher",
+    "condition": "仅模型使用指定段",
+    "published_vus_pr_pct": 43.42304238754844
+  },
+  "m_e8a524e4c7": {
+    "alias": "ref-coarse-crossfit-fisher",
+    "network": "reference",
+    "resolutions": [
+      32
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "fisher",
+    "name": "32 倍 + 五折统计 · Fisher",
+    "condition": "仅模型使用指定段",
+    "published_vus_pr_pct": 41.8016909315134
+  },
+  "m_8507951d0e": {
+    "alias": "ref-coarse-crossfit",
+    "network": "reference",
+    "resolutions": [
+      32
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "gaussian",
+    "name": "32 倍 + 五折统计 · 高斯",
+    "condition": "仅模型使用指定段",
+    "published_vus_pr_pct": 41.24501360391824
+  },
+  "m_8355a85381": {
+    "alias": "ref-six-prefix-fisher",
+    "network": "reference",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "prefix",
+    "fusion": "fisher",
+    "name": "六尺度 + 原统计 · Fisher",
+    "condition": "双方使用指定段",
+    "published_vus_pr_pct": 49.51053621732704
+  },
+  "m_5568cda33a": {
+    "alias": "ref-six-prefix",
+    "network": "reference",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "prefix",
+    "fusion": "gaussian",
+    "name": "六尺度 + 原统计 · 高斯",
+    "condition": "双方使用指定段",
+    "published_vus_pr_pct": 49.25574250181779
+  },
+  "m_d225c4656a": {
+    "alias": "ref-two-prefix-fisher",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "prefix",
+    "fusion": "fisher",
+    "name": "双尺度 + 原统计 · Fisher",
+    "condition": "双方使用指定段",
+    "published_vus_pr_pct": 48.8640258654532
+  },
+  "m_2b70881c45": {
+    "alias": "ref-two-prefix",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "prefix",
+    "fusion": "gaussian",
+    "name": "双尺度 + 原统计 · 高斯",
+    "condition": "双方使用指定段",
+    "published_vus_pr_pct": 48.75458712801551
+  },
+  "m_9ba701fddb": {
+    "alias": "ref-two-symmetric",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "symmetric",
+    "fusion": "gaussian",
+    "name": "双尺度 + 对称统计 · 高斯",
+    "condition": "双方使用指定段",
+    "published_vus_pr_pct": 48.39508430722287
+  },
+  "m_581fabada4": {
+    "alias": "stat-prefix",
+    "network": "none",
+    "resolutions": [],
+    "readout": "none",
+    "statistic": "prefix",
+    "fusion": "stand-alone",
+    "name": "指定段统计单用",
+    "condition": "双方使用指定段",
+    "published_vus_pr_pct": 45.71927365197906
+  },
+  "m_98812b1233": {
+    "alias": "stat-symmetric",
+    "network": "none",
+    "resolutions": [],
+    "readout": "none",
+    "statistic": "symmetric",
+    "fusion": "stand-alone",
+    "name": "指定段对称统计单用",
+    "condition": "双方使用指定段",
+    "published_vus_pr_pct": 42.96141772062599
+  },
+  "m_aabc704e8c": {
+    "alias": "stat-first10",
+    "network": "none",
+    "resolutions": [],
+    "readout": "none",
+    "statistic": "first10",
+    "fusion": "stand-alone",
+    "name": "前 10% 自建库 · 统计单用",
+    "condition": "只用观测，取前 10% 建库",
+    "published_vus_pr_pct": 43.11622798468933
+  },
+  "m_a9b31e74e8": {
+    "alias": "ref-six-acf",
+    "network": "reference",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "none",
+    "fusion": "acf",
+    "name": "六尺度＋自相关平滑",
+    "condition": "指定段归一化",
+    "published_vus_pr_pct": 46.60290362276972
+  },
+  "m_d8e172ac6c": {
+    "alias": "ref-six-mean",
+    "network": "reference",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "等权 logit · 1 / 2 / 4 / 8 / 16 / 32",
+    "condition": "指定段归一化",
+    "published_vus_pr_pct": 46.5169090871216
+  },
+  "m_a1083be414": {
+    "alias": "ref-1-4-16-32",
+    "network": "reference",
+    "resolutions": [
+      1,
+      4,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "等权 logit · 1 / 4 / 16 / 32",
+    "condition": "指定段归一化",
+    "published_vus_pr_pct": 46.286855675236524
+  },
+  "m_01e4360d63": {
+    "alias": "ref-1-8-32",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "等权 logit · 1 / 8 / 32",
+    "condition": "指定段归一化",
+    "published_vus_pr_pct": 45.943968374180386
+  },
+  "m_40e89cc446": {
+    "alias": "ref-six-leaves",
+    "network": "reference",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "leaf",
+    "fusion": "gaussian-half",
+    "name": "六尺度＋条件树叶异常分数",
+    "condition": "指定段归一化",
+    "published_vus_pr_pct": 45.19300986208066
+  },
+  "m_ccbb7ea90a": {
+    "alias": "ref-six-pca",
+    "network": "reference",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "pca",
+    "fusion": "support",
+    "name": "六尺度＋PCA 支持范围修正",
+    "condition": "指定段归一化",
+    "published_vus_pr_pct": 45.16300209776843
+  },
+  "m_b9fbd4efd4": {
+    "alias": "ref-two-acf",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "none",
+    "fusion": "acf",
+    "name": "双尺度＋自相关平滑",
+    "condition": "指定段归一化",
+    "published_vus_pr_pct": 45.00059031403132
+  },
+  "m_1bb433ddd2": {
+    "alias": "ref-1-2-4-8",
+    "network": "reference",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "等权 logit · 1 / 2 / 4 / 8",
+    "condition": "指定段归一化",
+    "published_vus_pr_pct": 44.79910808593914
+  },
+  "m_5286bb0e71": {
+    "alias": "ref-two-mean",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "等权 logit · 1 / 8",
+    "condition": "指定段归一化",
+    "published_vus_pr_pct": 44.65852329916366
+  },
+  "m_89363b390b": {
+    "alias": "ref-two-leaves",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "leaf",
+    "fusion": "gaussian-half",
+    "name": "双尺度＋条件树叶异常分数",
+    "condition": "指定段归一化",
+    "published_vus_pr_pct": 44.50755592587959
+  },
+  "m_e67bdff93e": {
+    "alias": "ref-two-pca",
+    "network": "reference",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "pca",
+    "fusion": "support",
+    "name": "双尺度＋PCA 支持范围修正",
+    "condition": "指定段归一化",
+    "published_vus_pr_pct": 44.04650270490605
+  },
+  "m_e43e2bbb8f": {
+    "alias": "softplus-1-8-32",
+    "network": "local",
+    "resolutions": [
+      1,
+      8,
+      32
+    ],
+    "readout": "softplus",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "Softplus · 1/8/32",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 47.37949006485155
+  },
+  "m_08aeacdfbb": {
+    "alias": "six-softplus",
+    "network": "local",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "softplus",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "六尺度 SRSA，逐尺度 Softplus 后取均值",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 47.31321088302167
+  },
+  "m_9e9f8705a3": {
+    "alias": "six-softplus-block-median",
+    "network": "local",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "softplus",
+    "statistic": "median-blocks",
+    "fusion": "gaussian",
+    "name": "六尺度 Softplus ＋ 分块中位近邻，高斯秩融合",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 47.2654376570878
+  },
+  "m_d260242b54": {
+    "alias": "six-mean-block-median",
+    "network": "local",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "median-blocks",
+    "fusion": "gaussian",
+    "name": "六尺度 SRSA ＋ 分块中位近邻，高斯秩融合",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 47.21223325574486
+  },
+  "m_89f88f1792": {
+    "alias": "softplus-octaves",
+    "network": "local",
+    "resolutions": [
+      1,
+      8,
+      32
+    ],
+    "readout": "octave-softplus",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "Softplus · 1/8/32 · 对数尺度插值",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 47.198301019785035
+  },
+  "m_b965225cab": {
+    "alias": "six-mean",
+    "network": "local",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "六尺度 SRSA",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 47.19763583225633
+  },
+  "m_33a541e4e7": {
+    "alias": "softplus-through-16",
+    "network": "local",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "readout": "softplus",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "Softplus · 1/2/4/8/16",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 46.880713440390736
+  },
+  "m_fb11316500": {
+    "alias": "six-crossfit",
+    "network": "local",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "gaussian",
+    "name": "六尺度 SRSA ＋ 五折近邻，高斯秩融合",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 46.67258184261088
+  },
+  "m_e57190e6a1": {
+    "alias": "six-crossfit-fisher",
+    "network": "local",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "fisher",
+    "name": "六尺度 SRSA ＋ 五折近邻，Fisher 融合",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 46.44102023000426
+  },
+  "m_0db3e00dbf": {
+    "alias": "two-crossfit",
+    "network": "local",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "gaussian",
+    "name": "原始＋8 倍 SRSA ＋ 五折近邻，高斯秩融合",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 45.43286016137286
+  },
+  "m_8907ed4297": {
+    "alias": "softplus-through-8",
+    "network": "local",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "readout": "softplus",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "Softplus · 1/2/4/8",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 45.36519082566332
+  },
+  "m_de561adedf": {
+    "alias": "two-crossfit-fisher",
+    "network": "local",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "fisher",
+    "name": "原始＋8 倍 SRSA ＋ 五折近邻，Fisher 融合",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 45.33799127528255
+  },
+  "m_68ce5b4797": {
+    "alias": "two-mean",
+    "network": "local",
+    "resolutions": [
+      1,
+      8
+    ],
+    "readout": "mean",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "原始＋8 倍 SRSA",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 44.9491280051771
+  },
+  "m_0192308dfc": {
+    "alias": "softplus-through-4",
+    "network": "local",
+    "resolutions": [
+      1,
+      2,
+      4
+    ],
+    "readout": "softplus",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "Softplus · 1/2/4",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 43.375816261432234
+  },
+  "m_8a186d5584": {
+    "alias": "coarse-crossfit-fisher",
+    "network": "local",
+    "resolutions": [
+      32
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "fisher",
+    "name": "32 倍 SRSA ＋ 五折近邻，Fisher 融合",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 42.26092163677668
+  },
+  "m_fe8c5eed05": {
+    "alias": "coarse-crossfit",
+    "network": "local",
+    "resolutions": [
+      32
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "gaussian",
+    "name": "32 倍 SRSA ＋ 五折近邻，高斯秩融合",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 41.83940472577048
+  },
+  "m_00fcea1d70": {
+    "alias": "coarse-block-median",
+    "network": "local",
+    "resolutions": [
+      32
+    ],
+    "readout": "mean",
+    "statistic": "median-blocks",
+    "fusion": "gaussian",
+    "name": "32 倍 SRSA ＋ 分块中位近邻，高斯秩融合",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 41.73447240341012
+  },
+  "m_1965471d2d": {
+    "alias": "native-crossfit",
+    "network": "local",
+    "resolutions": [
+      1
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "gaussian",
+    "name": "原始时间网格 SRSA ＋ 五折近邻，高斯秩融合",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 41.40943865967132
+  },
+  "m_fc11286841": {
+    "alias": "native-crossfit-fisher",
+    "network": "local",
+    "resolutions": [
+      1
+    ],
+    "readout": "mean",
+    "statistic": "crossfit",
+    "fusion": "fisher",
+    "name": "原始时间网格 SRSA ＋ 五折近邻，Fisher 融合",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 41.245620065764996
+  },
+  "m_73e775c734": {
+    "alias": "softplus-through-2",
+    "network": "local",
+    "resolutions": [
+      1,
+      2
+    ],
+    "readout": "softplus",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "Softplus · 1/2",
+    "condition": "无指定段，整段离线",
+    "published_vus_pr_pct": 40.23032868082945
+  },
+  "baseline-prefix-native": {
+    "alias": "baseline-prefix-native",
+    "network": "reference",
+    "resolutions": [
+      1
+    ],
+    "readout": "mean",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "SRSA 16k 原始单尺度指定段基线",
+    "condition": "协议对照"
+  },
+  "stream-six": {
+    "alias": "stream-six",
+    "network": "stream",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "held",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "六尺度 SRSA 历史端点回放",
+    "condition": "协议对照"
+  },
+  "stream-coarse": {
+    "alias": "stream-coarse",
+    "network": "stream",
+    "resolutions": [
+      32
+    ],
+    "readout": "held",
+    "statistic": "none",
+    "fusion": "model",
+    "name": "32 倍 SRSA 历史端点回放",
+    "condition": "协议对照"
+  },
+  "stream-stat": {
+    "alias": "stream-stat",
+    "network": "none",
+    "resolutions": [],
+    "readout": "none",
+    "statistic": "historical",
+    "fusion": "stand-alone",
+    "name": "倍增历史统计回放",
+    "condition": "协议对照"
+  },
+  "stream-six-stats": {
+    "alias": "stream-six-stats",
+    "network": "stream",
+    "resolutions": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "readout": "held",
+    "statistic": "historical",
+    "fusion": "running-z",
+    "name": "六尺度历史 SRSA 与历史统计融合",
+    "condition": "协议对照"
+  },
+  "stream-coarse-stats": {
+    "alias": "stream-coarse-stats",
+    "network": "stream",
+    "resolutions": [
+      32
+    ],
+    "readout": "held",
+    "statistic": "historical",
+    "fusion": "running-z",
+    "name": "32 倍历史 SRSA 与历史统计融合",
+    "condition": "协议对照"
+  }
+}

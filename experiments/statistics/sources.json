@@ -1,0 +1,65 @@
+[
+  {
+    "source": "raw/statistics_branch.py",
+    "original_sha256": "ed97b61dbdcf0a7580e23b6996f5c07b2b735286b2acca458511ed969cd55e0b",
+    "file": "statistics_branch.py",
+    "installed_sha256": "ed97b61dbdcf0a7580e23b6996f5c07b2b735286b2acca458511ed969cd55e0b",
+    "functions": []
+  },
+  {
+    "source": "raw/median_crossfit.py",
+    "original_sha256": "1d9dd27460fddf3ddd5aefb3c1be116d75fb1ba67fa4a57c4ab37405d0ca611c",
+    "file": "banks.py",
+    "installed_sha256": "1820a56048c8a46cda63e814581ad36e9b0897d5dab9fb6dacaf5bdbbd725ff2",
+    "functions": []
+  },
+  {
+    "source": "raw/invariant_bank.py",
+    "original_sha256": "8a803d0445caeebeb5f59774736703fa0413cffb500219a2aec219b12adb80f0",
+    "file": "symmetry.py",
+    "installed_sha256": "32dca08c454aabe278079efd74495c1049ddca4bc79c501049c69f8ee46ae92a",
+    "functions": []
+  },
+  {
+    "source": "raw/online.py",
+    "original_sha256": "d8c2b0aea9d77839f49de9115431fbbdc55a2d5484ee66ce32c5b2edfb192581",
+    "file": "historical.py",
+    "installed_sha256": "358ea37aa824f452344aeab03a8ad6126d8e803388b99a91b9b064824de72db7",
+    "functions": []
+  },
+  {
+    "source": "raw/tail_score.py",
+    "original_sha256": "bea82398da41694ec9e56a3c361b0ba8bf63e7c75855e042db881807688a9392",
+    "file": "tail_score.py",
+    "installed_sha256": "bea82398da41694ec9e56a3c361b0ba8bf63e7c75855e042db881807688a9392",
+    "functions": []
+  },
+  {
+    "source": "leaf_scores.py",
+    "original_sha256": "239b4dd50cc1bcebdc4320993ecad15df93ba7ccdd0730925f83cd8286bad55f",
+    "file": "leaf.py",
+    "installed_sha256": "239b4dd50cc1bcebdc4320993ecad15df93ba7ccdd0730925f83cd8286bad55f",
+    "functions": []
+  },
+  {
+    "source": "state_experiment.py",
+    "original_sha256": "25f2e461f5fe47c5a93e1b19b31f0dd1aa0e35c8213e5a3f8c4105f7c77701a9",
+    "file": "acf.py",
+    "installed_sha256": "b33d2088fcd2eacec9f0776a4721c84b84d790ebbaf8b2a7fddaf2d5991be53f",
+    "functions": [
+      "adaptive"
+    ]
+  },
+  {
+    "source": "pca_views.py",
+    "original_sha256": "73d8fe4224024366c8e079afc0ee0494016d53bf260352ac8cf70a580bed5da0",
+    "file": "pca.py",
+    "installed_sha256": "167f6a8eeea9ea202df4734a2ac6ac080f2a9e3adc0ab805edef22563d6cc74f",
+    "functions": [
+      "percentile",
+      "robust_z",
+      "subspace",
+      "pca_evidence"
+    ]
+  }
+]

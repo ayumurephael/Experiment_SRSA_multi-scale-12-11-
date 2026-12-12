@@ -1,0 +1,15 @@
+group,name,score,code,code_paths,proof,field
+整段离线,六尺度 SRSA，逐尺度 Softplus 后取均值,47.31321088302167,predict_portable.py,"['predict_portable.py', 'portable_operators.py', 'portable_operator_trial.py']",portable-operators/eva/per_file.csv,soft_union
+整段离线,六尺度 Softplus ＋ 分块中位近邻，高斯秩融合,47.2654376570878,predict_portable.py,"['predict_portable.py', 'portable_operators.py', 'raw/median_crossfit.py', 'feedback_fusion.py']",feedback-fusion/local/eva/per_file.csv,gaussian
+整段离线,六尺度 SRSA ＋ 分块中位近邻，高斯秩融合,47.21223325574486,predict_portable.py,"['predict_portable.py', 'raw/median_crossfit.py', 'median_mix.py']",median-results/eva/1-2-4-8-16-32/summary.json,combined
+整段离线,六尺度 SRSA,47.19763583225633,predict_portable.py,"['predict_portable.py', 'no_tr.py', 'portable_score.py']",portable-results/eva/1-2-4-8-16-32/summary.json,offline
+整段离线,六尺度 SRSA ＋ 五折近邻，高斯秩融合,46.67258184261088,predict_portable.py,"['predict_portable.py', 'no_tr.py', 'portable_score.py', 'raw/crossfit.py']",portable-results/eva/1-2-4-8-16-32/summary.json,offline_crossfit
+整段离线,六尺度 SRSA ＋ 五折近邻，Fisher 融合,46.44102023000426,predict_portable.py,"['predict_portable.py', 'no_tr.py', 'portable_score.py', 'raw/portable_fisher.py', 'raw/tail_score.py']",raw/portable-fisher/eva/1-2-4-8-16-32/summary.json,means_pct.fisher
+整段离线,原始＋8 倍 SRSA ＋ 五折近邻，高斯秩融合,45.43286016137286,predict_portable.py,"['predict_portable.py', 'no_tr.py', 'portable_score.py', 'raw/crossfit.py']",portable-results/eva/1-8/summary.json,offline_crossfit
+整段离线,原始＋8 倍 SRSA ＋ 五折近邻，Fisher 融合,45.33799127528255,predict_portable.py,"['predict_portable.py', 'no_tr.py', 'portable_score.py', 'raw/fisher_compact_views.py', 'raw/tail_score.py']",raw/portable-fisher/eva/1-8/summary.json,means_pct.fisher
+整段离线,原始＋8 倍 SRSA,44.9491280051771,predict_portable.py,"['predict_portable.py', 'no_tr.py', 'portable_score.py']",portable-results/eva/1-8/summary.json,offline
+整段离线,32 倍 SRSA ＋ 五折近邻，Fisher 融合,42.26092163677668,predict_portable.py,"['predict_portable.py', 'no_tr.py', 'portable_score.py', 'raw/portable_fisher.py', 'raw/tail_score.py']",raw/portable-fisher/eva/32/summary.json,means_pct.fisher
+整段离线,32 倍 SRSA ＋ 五折近邻，高斯秩融合,41.83940472577048,predict_portable.py,"['predict_portable.py', 'no_tr.py', 'portable_score.py', 'raw/crossfit.py']",portable-results/eva/32/summary.json,offline_crossfit
+整段离线,32 倍 SRSA ＋ 分块中位近邻，高斯秩融合,41.73447240341012,predict_portable.py,"['predict_portable.py', 'raw/median_crossfit.py', 'median_mix.py']",median-results/eva/32/summary.json,combined
+整段离线,原始时间网格 SRSA ＋ 五折近邻，高斯秩融合,41.40943865967132,predict_portable.py,"['predict_portable.py', 'no_tr.py', 'portable_score.py', 'raw/crossfit.py']",portable-results/eva/1/summary.json,offline_crossfit
+整段离线,原始时间网格 SRSA ＋ 五折近邻，Fisher 融合,41.245620065764996,predict_portable.py,"['predict_portable.py', 'no_tr.py', 'portable_score.py', 'raw/fisher_compact_views.py', 'raw/tail_score.py']",raw/portable-fisher/eva/1/summary.json,means_pct.fisher

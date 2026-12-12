@@ -1,0 +1,3 @@
+comparison,files,observations,sources,estimate_pp,lower_95_pp,upper_95_pp,bootstrap_replicates,seed
+six_minus_old_submission,180,164,17,7.457436724437308,5.436482451160289,9.398802659103513,40000,17
+three_minus_six,180,164,17,0.06627918182989401,-1.2475951388345545,1.5827780534842815,40000,17

@@ -1,0 +1,33 @@
+{
+  "scales": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "weight": 0.5,
+  "source_sha256": "78faff2fdbabe002ec3551660350cdb99e0c4f03428630cc3bf7def82bdaf0bd",
+  "development_files": [
+    "023_MITDB_id_5_Medical_tr_25000_1st_36913.csv",
+    "028_MITDB_id_10_Medical_tr_37500_1st_39948.csv",
+    "040_GHL_id_9_Sensor_tr_50000_1st_92001.csv",
+    "049_GHL_id_18_Sensor_tr_50000_1st_109001.csv",
+    "082_LTDB_id_4_Medical_tr_4456_1st_4556.csv",
+    "090_SVDB_id_7_Medical_tr_12157_1st_12257.csv",
+    "107_SVDB_id_24_Medical_tr_32805_1st_32905.csv",
+    "113_SVDB_id_30_Medical_tr_4552_1st_4652.csv",
+    "120_TAO_id_5_Environment_tr_500_1st_3.csv",
+    "126_TAO_id_11_Environment_tr_500_1st_7.csv",
+    "131_OPPORTUNITY_id_3_HumanActivity_tr_7016_1st_26691.csv",
+    "140_CATSv2_id_3_Sensor_tr_28307_1st_28407.csv"
+  ],
+  "development_means": {
+    "native": 0.3258326554575535,
+    "dual": 0.4321348940108338,
+    "leaf": 0.29001641579359333,
+    "leaf@0.5": 0.3894730362831819,
+    "leaf@1": 0.35855676985230783
+  }
+}

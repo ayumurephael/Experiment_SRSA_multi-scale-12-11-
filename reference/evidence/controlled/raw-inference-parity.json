@@ -1,0 +1,48 @@
+{
+  "public_weights": "7349e86b9149233ec79e866035c85e32c636153a00181fe5634f934fb174f7aa",
+  "cuda": "12.1",
+  "torch": "2.2.1+cu121",
+  "device": "NVIDIA A100 80GB PCIe",
+  "cases": [
+    {
+      "file": "016_MSL_id_15_Sensor_tr_500_1st_780.csv",
+      "points": 1096,
+      "channels": 55,
+      "component_max": {
+        "1": 0.0,
+        "8": 0.0,
+        "32": 0.0
+      },
+      "outputs": {
+        "equal": {
+          "pointwise_max": 0.0,
+          "score_sha256": "0147004eafae0eacd63ec48b7ac0925079168abfa4dfc1a74d5a38fc10a76e0c"
+        },
+        "octave-interpolation": {
+          "pointwise_max": 0.0,
+          "score_sha256": "db1303404dc7229d799d77cc89e653f3093e620893d6b890923281700b2ddb79"
+        }
+      }
+    },
+    {
+      "file": "116_TAO_id_1_Environment_tr_500_1st_3.csv",
+      "points": 10000,
+      "channels": 3,
+      "component_max": {
+        "1": 0.0,
+        "8": 0.0,
+        "32": 0.0
+      },
+      "outputs": {
+        "equal": {
+          "pointwise_max": 0.0,
+          "score_sha256": "6945468dbd41888777b0c14fc53437c77c2df8533ca366439fe6910cd725282d"
+        },
+        "octave-interpolation": {
+          "pointwise_max": 0.0,
+          "score_sha256": "ee6e37ca0a1d05b0a71d2dc832500c7c69c7fe0420e286a06df0eccb576555a4"
+        }
+      }
+    }
+  ]
+}

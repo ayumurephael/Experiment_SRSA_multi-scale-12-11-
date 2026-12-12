@@ -1,0 +1,119 @@
+{
+  "weights": "7349e86b9149233ec79e866035c85e32c636153a00181fe5634f934fb174f7aa",
+  "device": "cpu",
+  "precision": "float32",
+  "records": [
+    {
+      "channels": 2,
+      "transform": "反转通道顺序",
+      "model_rho": 1.0,
+      "model_max": 1.4681669532889963e-08,
+      "combined_rho": 1.0,
+      "combined_max": 0.0
+    },
+    {
+      "channels": 2,
+      "transform": "各通道不同单位倍率与零点",
+      "model_rho": 1.0,
+      "model_max": 5.067112587853195e-08,
+      "combined_rho": 0.9657947587580817,
+      "combined_max": 1.3616638041029063
+    },
+    {
+      "channels": 2,
+      "transform": "低 IQR 通道单独放大 65536 倍",
+      "model_rho": 0.9624576029720386,
+      "model_max": 0.04900542714224479,
+      "combined_rho": 0.9155969507632316,
+      "combined_max": 2.1329261279048266
+    },
+    {
+      "channels": 2,
+      "transform": "重复第一个传感器列",
+      "model_rho": 0.9925178149708769,
+      "model_max": 0.00626213614117356,
+      "combined_rho": 0.972034313716677,
+      "combined_max": 1.590598534437417
+    },
+    {
+      "channels": 2,
+      "transform": "移除最后一个传感器",
+      "model_rho": 0.9107435027753273,
+      "model_max": 0.02243554057887552,
+      "combined_rho": 0.898540590188547,
+      "combined_max": 2.5110436959785236
+    },
+    {
+      "channels": 2,
+      "transform": "采样加倍，每点重复两次",
+      "model_rho": 0.9865751763004039,
+      "model_max": 0.01325259860519283,
+      "combined_rho": 0.9805331888592393,
+      "combined_max": 2.2499681968723197
+    },
+    {
+      "channels": 2,
+      "transform": "末尾追加 151 个新工况观测",
+      "model_rho": 0.9561996235637067,
+      "model_max": 0.10683262035319044,
+      "combined_rho": 0.8980973227790209,
+      "combined_max": 3.6879727490153047
+    },
+    {
+      "channels": 5,
+      "transform": "反转通道顺序",
+      "model_rho": 1.0,
+      "model_max": 1.6665448174246755e-08,
+      "combined_rho": 0.9606630580106412,
+      "combined_max": 1.7959430051757561
+    },
+    {
+      "channels": 5,
+      "transform": "各通道不同单位倍率与零点",
+      "model_rho": 1.0,
+      "model_max": 4.690142667296282e-08,
+      "combined_rho": 0.9447401134915037,
+      "combined_max": 1.8328861440856827
+    },
+    {
+      "channels": 5,
+      "transform": "低 IQR 通道单独放大 65536 倍",
+      "model_rho": 0.9945333518720447,
+      "model_max": 0.02189115974744757,
+      "combined_rho": 0.9297013679814091,
+      "combined_max": 2.564292769295317
+    },
+    {
+      "channels": 5,
+      "transform": "重复第一个传感器列",
+      "model_rho": 0.9994747973983706,
+      "model_max": 0.0024643726146051093,
+      "combined_rho": 0.9638102667930589,
+      "combined_max": 1.6486784080914278
+    },
+    {
+      "channels": 5,
+      "transform": "移除最后一个传感器",
+      "model_rho": 0.9987197672889464,
+      "model_max": 0.003405974483695562,
+      "combined_rho": 0.9261741532610467,
+      "combined_max": 2.0553245869208165
+    },
+    {
+      "channels": 5,
+      "transform": "采样加倍，每点重复两次",
+      "model_rho": 0.9715331011884868,
+      "model_max": 0.009958354957085101,
+      "combined_rho": 0.9673867109579769,
+      "combined_max": 1.652587139598781
+    },
+    {
+      "channels": 5,
+      "transform": "末尾追加 151 个新工况观测",
+      "model_rho": 0.9810846584402277,
+      "model_max": 0.14138694051091116,
+      "combined_rho": 0.9663667679078365,
+      "combined_max": 3.805551435188616
+    }
+  ]
+}

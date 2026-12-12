@@ -1,0 +1,10 @@
+{
+  "count": 12,
+  "frozen": "gaussian",
+  "means": {
+    "control": 0.4467821023350342,
+    "gaussian": 0.4922270598743763,
+    "fisher": 0.4918139465950691
+  },
+  "revision": "7f66019dd2224147bd7a03d84afa435793e325becb59de046fc773ca2424eb24"
+}

@@ -1,0 +1,55 @@
+{
+  "selection": "shortest file from each of the first four distinct sources after sorting by length",
+  "upstream_scorer_sha256": "1fcddedf5ada1d5221f39ee568c7fddb9e7181bd7e1c19636c2cbecf40c97707",
+  "samples": [
+    {
+      "file": "016_MSL_id_15_Sensor_tr_500_1st_780.csv",
+      "original_range_auc_opt": {
+        "six_softplus": 0.27364928946271094,
+        "reference_fisher": 0.41256347522364295
+      },
+      "previous_scores": {
+        "six_softplus": 0.27364928946271094,
+        "reference_fisher": 0.41256347522364295
+      },
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "166_SMAP_id_23_Sensor_tr_1113_1st_1890.csv",
+      "original_range_auc_opt": {
+        "six_softplus": 0.8830356017475193,
+        "reference_fisher": 0.9412247490978538
+      },
+      "previous_scores": {
+        "six_softplus": 0.8830356017475193,
+        "reference_fisher": 0.9412247490978538
+      },
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "130_OPPORTUNITY_id_2_HumanActivity_tr_1045_1st_1145.csv",
+      "original_range_auc_opt": {
+        "six_softplus": 0.15233018677783214,
+        "reference_fisher": 0.1459264207323965
+      },
+      "previous_scores": {
+        "six_softplus": 0.15233018677783214,
+        "reference_fisher": 0.1459264207323965
+      },
+      "max_abs_error": 0.0
+    },
+    {
+      "file": "116_TAO_id_1_Environment_tr_500_1st_3.csv",
+      "original_range_auc_opt": {
+        "six_softplus": 0.8386898570237535,
+        "reference_fisher": 0.707053349021212
+      },
+      "previous_scores": {
+        "six_softplus": 0.8386898570237535,
+        "reference_fisher": 0.707053349021212
+      },
+      "max_abs_error": 0.0
+    }
+  ],
+  "max_abs_error": 0.0
+}

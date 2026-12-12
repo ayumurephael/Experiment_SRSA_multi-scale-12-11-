@@ -1,0 +1,25 @@
+{
+  "count": 180,
+  "scales": [
+    1
+  ],
+  "checkpoint_sha": "a39cfb416daedcfc602d703e632024dd7569d6edf04f7c1125f32335abc18ef1",
+  "complete": true,
+  "means_pct": {
+    "model": 35.1362471967963,
+    "stat": 38.000865867359295,
+    "gaussian": 41.40943865967132,
+    "fisher": 41.245620065764996,
+    "registered_gaussian": 43.52394488511194,
+    "registered_fisher": 43.42304238754844
+  },
+  "version": {
+    "raw\\portable_fisher.py": "83ca83fc4367f844bc186c2ac61e49c998fa4f9b9563b7580cbd9dbf5ca6d35e",
+    "raw\\tail_score.py": "bea82398da41694ec9e56a3c361b0ba8bf63e7c75855e042db881807688a9392",
+    "portable_readout.py": "eeda425ca734f43b74e44558ffd78637aaacc76ca781736306c413fbd5b40511",
+    "raw\\crossfit.py": "a956e4a526f7a7ba72fc3656fe4fb1f7a22cc0cfb658cd04c4e0da9854412e30",
+    "raw\\copula\\dev-summary.json": "2d530af4116315420de29c3c7fd7b69812e5222a1a5465ac1c7e736cc2897663",
+    "raw\\fisher_compact_views.py": "5f97fe4b31536458df12e4255eaf304080bb15673b69f9e0506d078db462453e"
+  },
+  "selection": "untuned transfer of the existing Tuning-M Fisher rule"
+}

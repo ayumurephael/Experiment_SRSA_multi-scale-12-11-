@@ -1,0 +1,9 @@
+{
+  "phase": "eva",
+  "detail": {
+    "files": 59,
+    "expected": 180,
+    "gpu_state": "running"
+  },
+  "time_utc": "2026-12-12T04:02:36.457884+00:00"
+}

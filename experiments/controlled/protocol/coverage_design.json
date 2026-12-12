@@ -1,0 +1,8 @@
+{
+  "question": "The development series improves as the highest octave increases. At exactly three view evaluations, do the selected native, middle and coarsest scales preserve more signal than three adjacent fine scales?",
+  "candidates": [[1,4,32],[1,8,32]],
+  "fixed_three_pass_control": [1,2,4],
+  "full_reference": [1,2,4,8,16,32],
+  "criterion": "On the 12 content-disjoint development files select the candidate with highest file-macro VUS-PR; ties at 12 decimals choose the smaller middle scale. Evaluate only this candidate on all 180, and reuse the two already fixed controls. All records use identical scale weights and geometry. This follow-up was formulated after the fixed depth study.",
+  "work_proxy": "Sum semantically evaluated model steps across windows and scales: number of actual (end-aligned) windows times min(2048,ceil(T/d)). Same model and input file, no benchmarked wall-clock or energy claim."
+}

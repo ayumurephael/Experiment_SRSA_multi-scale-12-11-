@@ -1,0 +1,6 @@
+{
+  "stage": "Added during the development run, before the controlled Eva cohort started",
+  "comparison": "For the already-fixed A and D window-level logits aligned to the shared right-endpoint clock, compare 0.5*(A+D) to 0.5*(softplus(A)+softplus(D)). All backbones, inputs, global raw scaler, window sizes, overlap, anchor conventions and weights are otherwise identical.",
+  "motivation": "The deployment readout applies Softplus separately at every scale. G_pre versus G_score isolates the effect of fusing pre-LayerNorm vectors. This additional positive-score comparator separately tests whether nonlinearity in a score fusion on these two controlled inputs matters.",
+  "rule": "Complete every record and report results as an effective method only when unrounded file-macro VUS-PR exceeds 0.4. The earlier Eva study motivated this comparator."
+}

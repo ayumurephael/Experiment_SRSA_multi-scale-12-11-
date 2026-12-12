@@ -1,0 +1,104 @@
+{
+  "cases": [
+    {
+      "file": "023_MITDB_id_5_Medical_tr_25000_1st_36913.csv",
+      "signature": "a32223d08f22708cf1f918794a6837078d6a7dff37116d4a3d3fafaf777e31a7",
+      "source_sha": "130f7c4404f8bd5807cde20e69478dd176c8da976bccef82c2f02c5386a377b7",
+      "period": 271,
+      "channels": 2,
+      "n": 100000
+    },
+    {
+      "file": "028_MITDB_id_10_Medical_tr_37500_1st_39948.csv",
+      "signature": "fa4bb4cb1cc37d83643635654ce32fc5b3c5907c849fb330b3edcff9bfdf6c42",
+      "source_sha": "b7bcf3bbe8215bb35da728da1b2fc9d49c2200f696bf8daba8a32f792b9b0dc7",
+      "period": 255,
+      "channels": 2,
+      "n": 150000
+    },
+    {
+      "file": "040_GHL_id_9_Sensor_tr_50000_1st_92001.csv",
+      "signature": "8b757bc10d4d3437f16271bd512616c7e74490aada87a73e3e06d60bc68687a6",
+      "source_sha": "c2a0f29c6af262fb16251d4663d5e56ef3dc8085f8a278ca2965e37901230699",
+      "period": 125,
+      "channels": 19,
+      "n": 200001
+    },
+    {
+      "file": "049_GHL_id_18_Sensor_tr_50000_1st_109001.csv",
+      "signature": "dad25112bd30ec283d452d55ae3523e45d06ae379229bbb3769e40c4721a7384",
+      "source_sha": "3097f30211eef2c905ca8b74066c56b0b365a32c5897fe4096b828e1bdf87f7e",
+      "period": 125,
+      "channels": 19,
+      "n": 200001
+    },
+    {
+      "file": "082_LTDB_id_4_Medical_tr_4456_1st_4556.csv",
+      "signature": "6c5e1a97c220caa12ce5ede0691227c485803caca8832935d33b36762937b228",
+      "source_sha": "698edd323bc804f797cf5d8e4222d70844f10202081d4379543f162315f43183",
+      "period": 115,
+      "channels": 2,
+      "n": 100000
+    },
+    {
+      "file": "090_SVDB_id_7_Medical_tr_12157_1st_12257.csv",
+      "signature": "ea1628e57c59182e30b08fd9d4ec14bc8b66b4b7b21f66d671ffacd18404427f",
+      "source_sha": "443e3e64f65cb7c4002c4e149dc12997889d7f2e74cfdb275b023a3a2b4ab846",
+      "period": 112,
+      "channels": 2,
+      "n": 50000
+    },
+    {
+      "file": "107_SVDB_id_24_Medical_tr_32805_1st_32905.csv",
+      "signature": "8978753a87c64a01af98c4c45035bbe79db62e8c440039a3832b88ead8b522d0",
+      "source_sha": "79af5662ff1534500c68e74263822019bd2f0ed25d82f46e46f8779888730219",
+      "period": 105,
+      "channels": 2,
+      "n": 230400
+    },
+    {
+      "file": "113_SVDB_id_30_Medical_tr_4552_1st_4652.csv",
+      "signature": "0a23c456efbda6512612acb82e87b4c0d2a5118799b5da4f5acf0b1f85355478",
+      "source_sha": "c79e1884bc009b1b0d11ca8b27c5c4d33a535f949de2ee4851ae81e5e422eda7",
+      "period": 8,
+      "channels": 2,
+      "n": 230400
+    },
+    {
+      "file": "120_TAO_id_5_Environment_tr_500_1st_3.csv",
+      "signature": "a96150c54fcc698ca57c4e86e2b286acdac633c9b7b4fe9fcf7fcc0b87232d6e",
+      "source_sha": "5926d15432d2b67d7348b6107c06daa7707b78f3994e0d9fb11b70afc74a6763",
+      "period": 294,
+      "channels": 3,
+      "n": 10000
+    },
+    {
+      "file": "126_TAO_id_11_Environment_tr_500_1st_7.csv",
+      "signature": "e5e1ef176ef71f40fda766b823b12a1a57bfe04b5c70e493720aa52f014a2208",
+      "source_sha": "bb5df8d457b6b06ae6d9386651252294e22f9a5c3ffe58264c47a9b3b1b7679e",
+      "period": 287,
+      "channels": 3,
+      "n": 10000
+    },
+    {
+      "file": "131_OPPORTUNITY_id_3_HumanActivity_tr_7016_1st_26691.csv",
+      "signature": "477e83540a0d9d765d561d2551a232988e72db015e1bd25ceee7047dd4c67aed",
+      "source_sha": "da34489a3117911ac3ca04dcd4e0e2c153e499cd96bcb6add38b050124d796f4",
+      "period": 36,
+      "channels": 248,
+      "n": 28066
+    },
+    {
+      "file": "140_CATSv2_id_3_Sensor_tr_28307_1st_28407.csv",
+      "signature": "e59d8d7667b908dd1b0f2cd2ffdc8ed0f218ba8e27cde0cd4caf21fe070b16e7",
+      "source_sha": "c4e9706efd923a595d93ade46d20cad0ac586bc704eec5ec98009afda585db7b",
+      "period": 125,
+      "channels": 17,
+      "n": 400000
+    }
+  ],
+  "locked_fixed_rule": "centered 17-point uniform mean of probabilities, nearest padding",
+  "candidate_selection": "mean per-file VUS-PR on the 12 cross-checked Tuning-M files; report preexisting Eva180 using selected global rule; distinguish exploratory post-hoc confirmation vs unseen test",
+  "eva_matrix_count": 164,
+  "model": "a39cfb416daedcfc602d703e632024dd7569d6edf04f7c1125f32335abc18ef1"
+}

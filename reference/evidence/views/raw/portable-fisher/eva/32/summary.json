@@ -1,0 +1,25 @@
+{
+  "count": 180,
+  "expected": 180,
+  "complete": true,
+  "checkpoint_sha": "a39cfb416daedcfc602d703e632024dd7569d6edf04f7c1125f32335abc18ef1",
+  "scales": [
+    32
+  ],
+  "means_pct": {
+    "model": 39.05172406650046,
+    "stat": 38.000865867359295,
+    "gaussian": 41.83940472577048,
+    "fisher": 42.26092163677668,
+    "registered_gaussian": 41.24501360391824,
+    "registered_fisher": 41.8016909315134
+  },
+  "version": {
+    "raw\\portable_fisher.py": "83ca83fc4367f844bc186c2ac61e49c998fa4f9b9563b7580cbd9dbf5ca6d35e",
+    "raw\\tail_score.py": "bea82398da41694ec9e56a3c361b0ba8bf63e7c75855e042db881807688a9392",
+    "portable_readout.py": "eeda425ca734f43b74e44558ffd78637aaacc76ca781736306c413fbd5b40511",
+    "raw\\crossfit.py": "a956e4a526f7a7ba72fc3656fe4fb1f7a22cc0cfb658cd04c4e0da9854412e30",
+    "raw\\copula\\dev-summary.json": "2d530af4116315420de29c3c7fd7b69812e5222a1a5465ac1c7e736cc2897663"
+  },
+  "files_sha256": "37b1f6bcfca7b55abe431c9f323d033ad8b200a2fc1d594ad1e197297de4ae20"
+}

@@ -1,0 +1,10 @@
+# Portable inference and the pinned official metric implementation (Python >= 3.10).
+# For CUDA, install the torch build that matches the GPU runtime before this file.
+numpy>=1.23
+pandas>=1.5
+scipy>=1.9
+scikit-learn>=1.2
+statsmodels>=0.13
+matplotlib>=3.6
+requests>=2.28
+torch>=2.2

@@ -1,0 +1,26 @@
+[
+  {
+    "file": "016_MSL_id_15_Sensor_tr_500_1st_780.csv",
+    "unmodified_official": 0.3851782603681495,
+    "efficient": 0.3851782603681495,
+    "abs_error": 0.0
+  },
+  {
+    "file": "166_SMAP_id_23_Sensor_tr_1113_1st_1890.csv",
+    "unmodified_official": 0.9633535326498457,
+    "efficient": 0.9633535326498457,
+    "abs_error": 0.0
+  },
+  {
+    "file": "130_OPPORTUNITY_id_2_HumanActivity_tr_1045_1st_1145.csv",
+    "unmodified_official": 0.14421034538572608,
+    "efficient": 0.14421034538572608,
+    "abs_error": 0.0
+  },
+  {
+    "file": "116_TAO_id_1_Environment_tr_500_1st_3.csv",
+    "unmodified_official": 0.7267983934131876,
+    "efficient": 0.7267983934131877,
+    "abs_error": 1.1102230246251565e-16
+  }
+]

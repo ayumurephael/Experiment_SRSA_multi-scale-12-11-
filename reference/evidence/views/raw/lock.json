@@ -1,0 +1,38 @@
+{
+  "name": "ensemble@1",
+  "policy": "max dev12 file-macro VUS-PR across 4 statistics branches and 3 fixed weights; first candidate on exact tie; single frozen choice on Eva",
+  "cases": [
+    "023_MITDB_id_5_Medical_tr_25000_1st_36913.csv",
+    "028_MITDB_id_10_Medical_tr_37500_1st_39948.csv",
+    "040_GHL_id_9_Sensor_tr_50000_1st_92001.csv",
+    "049_GHL_id_18_Sensor_tr_50000_1st_109001.csv",
+    "082_LTDB_id_4_Medical_tr_4456_1st_4556.csv",
+    "090_SVDB_id_7_Medical_tr_12157_1st_12257.csv",
+    "107_SVDB_id_24_Medical_tr_32805_1st_32905.csv",
+    "113_SVDB_id_30_Medical_tr_4552_1st_4652.csv",
+    "120_TAO_id_5_Environment_tr_500_1st_3.csv",
+    "126_TAO_id_11_Environment_tr_500_1st_7.csv",
+    "131_OPPORTUNITY_id_3_HumanActivity_tr_7016_1st_26691.csv",
+    "140_CATSv2_id_3_Sensor_tr_28307_1st_28407.csv"
+  ],
+  "values": {
+    "global@0.25": 0.4586005203232864,
+    "global@0.5": 0.4699817355873555,
+    "global@1": 0.48596722412281096,
+    "marginal@0.25": 0.4599107684002571,
+    "marginal@0.5": 0.47351673715341547,
+    "marginal@1": 0.48849354124335914,
+    "joint@0.25": 0.45709564080692705,
+    "joint@0.5": 0.4683735929512632,
+    "joint@1": 0.48246782328797044,
+    "ensemble@0.25": 0.45953770376012715,
+    "ensemble@0.5": 0.4741260178322501,
+    "ensemble@1": 0.4900112617959705
+  },
+  "native": 0.3258326554575535,
+  "dual": 0.4321348940108338,
+  "code": {
+    "run.py": "2da6c33a1c762ce6a0d0d697fab5d33a954923975d35009c991565e96d087095",
+    "statistics_branch.py": "ed97b61dbdcf0a7580e23b6996f5c07b2b735286b2acca458511ed969cd55e0b"
+  }
+}

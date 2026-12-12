@@ -1,0 +1,17 @@
+{
+  "split": "dev",
+  "count": 12,
+  "means": {
+    "mean": 0.433750043521736,
+    "trim": 0.42048725868716486,
+    "median": 0.41035849167138627,
+    "rank": 0.4312883690876225,
+    "soft_union": 0.4467821023350342
+  },
+  "frozen": "soft_union",
+  "rules": {
+    "portable_operators.py": "205eac6047a05ca378189d44f1a5cf95af0cfde29f687b0d2c9411e1a335c7ed",
+    "portable_operator_trial.py": "0df164d2bed30e18ec13f8c9e67909478f29f5a8227cf76ce4641438eafe8606"
+  },
+  "selection": "best file mean on the 12 Tuning-M files, fixed for all 180 Eva-M files"
+}

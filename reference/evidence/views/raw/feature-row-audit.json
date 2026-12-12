@@ -1,0 +1,5 @@
+{
+  "count": 192,
+  "files_with_missing_labels": {},
+  "method": "Compare X-only dropna mask to full-frame dropna; all labels present implies equality"
+}
