@@ -13,7 +13,7 @@
     "PA-F1": 0.6531326321167831,
     "Event-based-F1": 0.5540663221463614,
     "R-based-F1": 0.4418198109701957,
-    "Affiliation-F": 0.8560487394451095
+    "Affiliation-F": 0.8560487394451093
   },
   "model_card": "https://huggingface.co/ayumurephael/SRSA-256-step16000/blob/8ef7488de24a16043ec4f3b3ae4aac1dc6e087cf/README.md"
 }

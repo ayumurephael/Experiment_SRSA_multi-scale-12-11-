@@ -127,8 +127,15 @@ def verify():
     from inference.api import methods, Scorer
     table, sources, vus = summaries()
     catalog = methods()
-    if {key for key in catalog if key.startswith("m_")} != set(table.index):
-        raise ValueError("Method IDs and the evidence matrix disagree")
+    # The evidence matrix (results/per_file.csv) now also carries six experiment-3
+    # controlled configurations (C, C_first, D, F_record, G_window_*). Those use
+    # dedicated input transforms in experiments/controlled and are not callable
+    # through the generic inference API. Every callable report method must still
+    # have exactly one score column; extra columns are checked by summaries()
+    # against results/methods.csv, including their code hashes and evidence paths.
+    callable_ids = {key for key in catalog if key.startswith("m_")}
+    if not callable_ids.issubset(set(table.index)):
+        raise ValueError("A callable method is missing from the evidence matrix")
     for key, row in catalog.items():
         if Scorer(row["alias"]).method_id != key:
             raise ValueError(f"Alias mismatch: {key}")

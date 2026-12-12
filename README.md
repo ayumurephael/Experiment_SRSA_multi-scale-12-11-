@@ -1,6 +1,6 @@
 # SRSA-256 多尺度实验复现指南
 
-冻结 SRSA-256 第 16,000 步的权重，对同一个样本按 1、2、4、8、16、32 倍构造六个观测视图，融合各尺度的 Softplus 异常证据。该配置在 TSB-AD-M Eva 的 180 个多变量文件上取得 **47.3132% VUS-PR**。每份文件权重相同。其余 50 个固定实验配置及各自允许使用的信息见方法索引。[方法索引](METHODS.md) · [交互分析报告](report/SRSA冻结权重47目标分析.html) · [Hugging Face 模型卡](https://huggingface.co/ayumurephael/SRSA-256-step16000)
+冻结 SRSA-256 第 16,000 步的权重，对同一个样本按 1、2、4、8、16、32 倍构造六个观测视图，融合各尺度的 Softplus 异常证据。该配置在 TSB-AD-M Eva 的 180 个多变量文件上取得 **47.3132% VUS-PR**。每份文件权重相同。其余 56 个固定实验配置及各自允许使用的信息见方法索引。其中实验三新增的 6 个受控对照（C、C_first、D、F_record、G_window_score、G_window_softplus）使用专门的输入变换，复现入口为 `experiments/controlled/`，未列入 `inference/methods.json` 的 51 个报告方案（该 API 另含 6 个原生／历史对照）。[方法索引](METHODS.md) · [交互分析报告](report/SRSA冻结权重47目标分析.html) · [Hugging Face 模型卡](https://huggingface.co/ayumurephael/SRSA-256-step16000)
 
 | 要做的事 | 入口 | 会得到什么 |
 |---|---|---|
@@ -58,7 +58,7 @@ python evaluation/score_files.py --data "$data" --scores work/six-softplus/score
 
 推理读取观测列、按官方样本顺序写出 `<文件名主干>.npy` 和校验回执。同一配置中断后，可在原推理命令末尾加 `--resume`。评分读取相同保留行的 `Label`，用第一观测通道估计周期，并调用随包固定的 TSB-AD 官方积分和 F1 实现。`per_file.csv` 给出每份序列的九项指标，`summary.json` 给出宏平均。并发评分的内存随 `--jobs` 和记录长度增加。若只测若干文件，两个入口都传同一个带 `file_name` 表头的 `--file-list`。[官方指标来源](evaluation/vendor/UPSTREAM.json)
 
-直接核对报告数字只需要下列命令。程序会校验 51 个方法的逐文件向量、研究代码哈希，以及六尺度 Softplus 与榜单提交 CSV 的逐文件一致性。180 份文件对应 164 份独立观测和 17 个来源，来源等权口径先在各来源内合并重复观测。
+直接核对报告数字只需要下列命令。程序会校验 57 个方法的逐文件向量（含实验三 6 个受控对照）、研究代码哈希，以及六尺度 Softplus 与榜单提交 CSV 的逐文件一致性。180 份文件对应 164 份独立观测和 17 个来源，来源等权口径先在各来源内合并重复观测。
 
 ```powershell
 python evaluation/summarize.py --output work/recomputed

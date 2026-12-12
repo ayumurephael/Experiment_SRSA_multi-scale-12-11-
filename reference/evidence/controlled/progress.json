@@ -1,9 +1,8 @@
 {
-  "phase": "eva",
+  "phase": "complete",
   "detail": {
-    "files": 59,
-    "expected": 180,
-    "gpu_state": "running"
+    "dataset": "TSB-AD-M",
+    "files": 180
   },
-  "time_utc": "2026-12-12T04:02:36.457884+00:00"
+  "time_utc": "2026-12-12T06:08:13.285979+00:00"
 }

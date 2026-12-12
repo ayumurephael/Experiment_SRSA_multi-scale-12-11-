@@ -1,11 +1,11 @@
 {
-  "as_of_utc": "2026-12-12T04:03:26+00:00",
-  "original_html_sha256": "cc2082c79d2eafcc8e5ca8515083889d10514b5060d2732430f1684599f6da69",
-  "portable_html_sha256": "69eab1d20ec212d7a5dda45b30ad0e7c12f9d9a479c5bb11f17e2c836240b421",
-  "local_href_occurrences": 174,
-  "unique_targets": 129,
-  "catalog_files": 34,
-  "methods": 51,
+  "as_of_utc": "2026-12-12T07:41:46+00:00",
+  "original_html_sha256": "1308605b2d4ede0fdee124010047cae4bcda05603ecc3a28e19b6eb08540fd3e",
+  "portable_html_sha256": "b0699976acfc5960d9707ff71ac5bef810bb87ae552837bad7fedcfda711454b",
+  "local_href_occurrences": 181,
+  "unique_targets": 136,
+  "catalog_files": 36,
+  "methods": 57,
   "input_files": 180,
   "source_index": [
     {
@@ -201,6 +201,30 @@
       "sha256": "7f68ab32ef7610735e3cb69913c36d0768e00a8132939939c87e175ad664c2fd"
     },
     {
+      "source": "2026-12-11-srsa-experiment3/metrics/controlled/duplicate_inputs.csv",
+      "copy": "reference/evidence/controlled/metrics/controlled/duplicate_inputs.csv",
+      "source_sha256": "e805f5e70a1bf8724d6795859434c5e497bc22341559575cc0c78ac2760b14df",
+      "sha256": "e805f5e70a1bf8724d6795859434c5e497bc22341559575cc0c78ac2760b14df"
+    },
+    {
+      "source": "2026-12-11-srsa-experiment3/metrics/controlled/eva_contrasts.csv",
+      "copy": "reference/evidence/controlled/metrics/controlled/eva_contrasts.csv",
+      "source_sha256": "fb06de183b52bb0db6f4bc6101e3f7a53e4b5fe281fe7a9d2740f943d76d547e",
+      "sha256": "fb06de183b52bb0db6f4bc6101e3f7a53e4b5fe281fe7a9d2740f943d76d547e"
+    },
+    {
+      "source": "2026-12-11-srsa-experiment3/metrics/controlled/eva_per_file.csv",
+      "copy": "reference/evidence/controlled/metrics/controlled/eva_per_file.csv",
+      "source_sha256": "0ca683698f56827d4f401c35b99e353b2c8e6f87216c942c18c7a7adc242dd97",
+      "sha256": "0ca683698f56827d4f401c35b99e353b2c8e6f87216c942c18c7a7adc242dd97"
+    },
+    {
+      "source": "2026-12-11-srsa-experiment3/metrics/controlled/paired_effects.csv",
+      "copy": "reference/evidence/controlled/metrics/controlled/paired_effects.csv",
+      "source_sha256": "fc59527c02dc9be16381f9d79fd8ab01a265e7f577a03b9587522d2f7ede894c",
+      "sha256": "fc59527c02dc9be16381f9d79fd8ab01a265e7f577a03b9587522d2f7ede894c"
+    },
+    {
       "source": "2026-12-11-srsa-experiment3/metrics/coverage_budget/dev_summary.json",
       "copy": "reference/evidence/controlled/metrics/coverage_budget/dev_summary.json",
       "source_sha256": "fe42f80555bfbf16e53d000f6b25b0435b1d16e0b5b1638c10cb51cbbd82943c",
@@ -275,8 +299,8 @@
     {
       "source": "2026-12-11-srsa-experiment3/progress.json",
       "copy": "reference/evidence/controlled/progress.json",
-      "source_sha256": "a5fda45634f86c1fe8619de51d87e8bf308abd00ecb9038bfb84fd56bbb352ce",
-      "sha256": "a5fda45634f86c1fe8619de51d87e8bf308abd00ecb9038bfb84fd56bbb352ce"
+      "source_sha256": "e3d37f7d8fdf82445c9a04e082996894fac37c7f398e78158ae01ac2fab04142",
+      "sha256": "e3d37f7d8fdf82445c9a04e082996894fac37c7f398e78158ae01ac2fab04142"
     },
     {
       "source": "2026-12-11-srsa-experiment3/raw-inference-parity.json",
@@ -707,14 +731,14 @@
     {
       "source": "2026-12-11-srsa-vuspr/qualified-all-files.csv",
       "copy": "reference/evidence/views/qualified-all-files.csv",
-      "source_sha256": "53e62781c38fd45efad91febfb33e9ef6a4e759895a13b4fa1da85f7744ee8a4",
-      "sha256": "53e62781c38fd45efad91febfb33e9ef6a4e759895a13b4fa1da85f7744ee8a4"
+      "source_sha256": "239d9f6cb18c63ef39bb90eaacda972cb56334fac415c98ef7a5e2828ec2992b",
+      "sha256": "239d9f6cb18c63ef39bb90eaacda972cb56334fac415c98ef7a5e2828ec2992b"
     },
     {
       "source": "2026-12-11-srsa-vuspr/qualified-methods.csv",
       "copy": "reference/evidence/views/qualified-methods.csv",
-      "source_sha256": "10a2f749b0ca93bb80fd6b68ffefd0657334c6ea12ad1b9631eca2f4381550db",
-      "sha256": "10a2f749b0ca93bb80fd6b68ffefd0657334c6ea12ad1b9631eca2f4381550db"
+      "source_sha256": "35cdefdc46931830702d48f20e1dac0b6907bba33a41807d7035b93029508c51",
+      "sha256": "35cdefdc46931830702d48f20e1dac0b6907bba33a41807d7035b93029508c51"
     },
     {
       "source": "2026-12-11-srsa-vuspr/qualified-portable-configs.csv",

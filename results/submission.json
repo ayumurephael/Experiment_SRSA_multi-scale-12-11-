@@ -2,10 +2,10 @@
   "pr": "https://github.com/thedatumorg/TSB-AD/pull/93",
   "title": "Add pretrained SRSA-256 with six-scale Softplus to the TSB-AD-M leaderboard",
   "state": "open",
-  "head": "37399fa7e0759dbb08aec66a77d97d43411d9ecc",
-  "fork_main": "37399fa7e0759dbb08aec66a77d97d43411d9ecc",
-  "tree": "ea12463bbab982cb4e7aff791781949d17a5a222",
-  "csv_sha256": "53730e2df6fcd146adff9fbfbd48f1b6c2ac3c9fb60400b46a77125a2c05a5e2",
-  "updated_at": "2026-12-12T02:34:37Z",
+  "head": "001905cda018a85d9ea03b8bab55974edf4d4f36",
+  "fork_main": "001905cda018a85d9ea03b8bab55974edf4d4f36",
+  "tree": "faaf37e209ceeee5f1b37c14d5dc384caeecd504",
+  "csv_sha256": "0c2180a11096e12ee76bb21fc862a7bb200a159f064ac95dc000ba7c98052d6e",
+  "updated_at": "2026-12-12T04:09:27Z",
   "source_repo": "https://github.com/ayumurephael/TSB-AD"
 }
